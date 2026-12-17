@@ -1,0 +1,43 @@
+# Unityプロジェクトのフォルダ名を指定して除外設定を適用
+HmameProject-1/[Ll]ibrary/
+HmameProject-1/[Tt]emp/
+HmameProject-1/[Oo]bj/
+HmameProject-1/[Bb]uild/
+HmameProject-1/[Bb]uilds/
+HmameProject-1/[探]Logs/
+HmameProject-1/[MemoryCaptures]/
+
+# Asset Store関連
+MyUnityProject/[Aa]ssets/AssetStoreTools*
+
+# 自動生成されるプロジェクトファイル
+HmameProject-1/*.csproj
+HmameProject-1/*.unityproj
+HmameProject-1/*.sln
+HmameProject-1/*.suo
+HmameProject-1/*.tmp
+HmameProject-1/*.user
+HmameProject-1/*.userprefs
+HmameProject-1/*.pidb
+HmameProject-1/*.booproj
+HmameProject-1/*.svd
+HmameProject-1/*.pdb
+HmameProject-1/*.opendb
+HmameProject-1/*.VC.db
+
+# OSの一時ファイル（これはプロジェクト外にもできるのでそのまま）
+.DS_Store
+Thumbs.db
+
+# Visual Studio のキャッシュと設定（これが必要！）
+.vs/
+[Hh]mameProject-1/.vs/
+
+/[Hh]mameProject-1/Logs/
+
+# Unity generated logs
+/HmameProject-1/Logs/
+
+# User-specific settings (optional)
+/HmameProject-1/UserSettings/HmameProject-1/Logs/
+HmameProject-1/UserSettings/
